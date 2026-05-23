@@ -1,0 +1,36 @@
+# Environment — NEVER commit API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated output (can be huge)
+output/
+
+# Session memory (local DB)
+memory.db
+
+# Node
+node_modules/
+.next/
+.expo/
+*.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
